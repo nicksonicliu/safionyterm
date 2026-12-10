@@ -1,90 +1,261 @@
-Safiony Terms of Use
-Effective Date: December 12, 2026
-Welcome to Safiony. Please read the following terms carefully before using the App. By downloading, installing, or using this App, you agree to be bound by these terms. If you do not agree with any part of these terms, please stop using the App and uninstall it.
-1. Description of Service and Tool Positioning
-	•	Tool Functionality: Safiony is an identification and information retrieval tool for ingredient lists of personal care products. The App is designed to compare the product ingredients you scan or input with the personal skin condition profile you have filled out and the built-in public ingredient database, and to present you with matching records.
-	•	Non-Medical Nature: The App only provides retrieval and presentation of public information and does not constitute medical advice, diagnosis, treatment plans, or a final conclusion regarding the safety of any product. The use of this App does not replace professional medical advice. Please consult a doctor before making any health-related decisions.
-	•	Accounts and Guest Mode: You can use the basic scanning and ingredient query functions of the App without registering an account (i.e., in Guest Mode). After creating an account, you can use expanded features such as multi-member profile management and custom risk lists.
-2. Data Storage and Privacy Protection
-	•	Purely Local Storage: In the current version, the account/password you set, the ingredient database, the skin health profile you fill out, scan records, and matching results are all stored solely on your local device. The App does not contain account servers or cloud synchronization features.
-	•	Zero Data Collection: The developer cannot access, collect, upload, or share your personal health data and usage records with any third parties.
-	•	Data Deletion: Uninstalling the App, deleting your account in the settings, or clearing app data will permanently delete the corresponding data mentioned above and cannot be recovered. For more details, please refer to the "Safiony Privacy Policy."
-3. User-Generated Content (UGC)
-The ingredient names you manually enter or edit during the scanning process, as well as the tag information added to your "Watchlist," are stored only locally on your device, will not be uploaded to any server, and cannot be accessed by the developer. You are responsible for the information you input.
-4. Database Sources and Intellectual Property
-	•	Data Sources: The built-in ingredient information, safety warnings, and related risk tags in the App are compiled based on public regulatory documents (such as EU Cosmetic Regulations, China's "Inventory of Existing Cosmetic Ingredients," etc.), public literature, and industry reports.
-	•	Intellectual Property: The App does not claim ownership of the original public data. However, the intellectual property rights to the App's software code, UI design, tag classification system, matching algorithm, and database compilation results belong to the developer.
-	•	Usage Restrictions: Without explicit written permission, you may not use the App to scrape, crawl, copy, sell, or redistribute any content of the built-in database, and you may not use the App for any illegal purposes.
-5. Disclaimer and Limitation of Liability
-	•	Information Limitations: The App's database is compiled based on available public information; however, the completeness of ingredient labeling is limited by the actual labeling on the product, the coverage of the database, and the timeliness of updates. The developer assumes no liability for any consequences arising from ingredients not being included in the database, OCR text recognition deviations, incomplete label information, or formula changes.
-	•	Individual Differences: Ingredient risks are closely related to an individual's actual skin type, allergy history, usage concentration, and the product's formula. The matching results presented by the App are for reference only and do not constitute purchasing advice. The developer assumes no legal liability for the actual effects or health outcomes after you use or purchase a specific product.
-	•	Recognition Limitations: Optical Character Recognition (OCR) technology is subject to inevitable errors. For recognition errors caused by lighting, camera angles, font distortion, etc., you should independently verify the original product label before use.
-6. Subscriptions and Payments
-Safiony offers certain premium features (such as multi-user profiles, full category recognition, etc.), which you can unlock through Apple App Store In-App Purchases.
-	•	Subscription Plans:
-	•	Monthly Subscription: Duration of 1 month. The price is subject to the real-time display on the App Store.
-	•	Yearly Subscription: Duration of 1 year. The price is subject to the real-time display on the App Store.
-	•	Lifetime Purchase: A one-time payment, not an auto-renewing subscription. The specific price is subject to the display in the in-app purchase flow.
-	•	Auto-Renewal Mechanism: For auto-renewing subscriptions, your Apple ID account will be automatically charged for renewal within 24 hours prior to the end of the current subscription period, unless auto-renewal is turned off at least 24 hours before the end of the current period.
-	•	Management and Cancellation: You can manage or cancel auto-renewal in your iOS device's "Settings" > "Apple ID" > "Subscriptions". After cancellation, the remaining time in the current subscription period will still be available, and no further charges will be made upon expiration.
-	•	Refunds: All refund requests must be submitted through Apple's official refund process. The developer does not have the authority to process refunds for you directly.
-7. Agreement Updates and Termination
-	•	Agreement Updates: This agreement is updated with new versions of the App. When material changes occur, we will notify you within the App via a pop-up or update notes. If you continue to use the App after the agreement is updated, it is deemed that you accept the revised terms.
-	•	Right to Terminate: You have the right to delete your account and all local data in the settings page at any time to terminate this agreement. If you violate the usage restriction clauses in this agreement, the developer reserves the right to restrict or terminate your use of the App through technical means.
-8. Contact Us
-If you have any questions about this agreement or encounter any problems during use, you can contact us by sending an email to 13510810815@139.com.
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safiony - Terms of Use</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --text-color: #333333;
+            --bg-color: #f5f6fa;
+            --card-bg: #ffffff;
+            --border-radius: 16px;
+        }
 
-Safiony 用户协议
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-生效日期：2026年12月12日
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            padding: 20px;
+            -webkit-font-smoothing: antialiased;
+        }
 
-欢迎使用 Safiony。请在使用本 App 前仔细阅读以下条款。您下载、安装或使用本 App，即表示您同意受本协议的约束。如果您不同意本协议的任何内容，请停止使用并卸载本 App。
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
 
-一、服务说明与工具定位
+        .card {
+            background-color: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
 
-• 工具属性：Safiony 是一款个人洗护产品成分表的识别与信息检索工具。本 App 旨在将您扫描或输入的产品成分，与您自行填写的个人皮肤状态档案及内置的公开成分数据库进行比对，并向您呈现匹配的记录。
-• 非医疗属性：本 App 仅提供公开信息的检索与呈现，不构成医疗建议、诊断、治疗方案或对任何产品安全性的最终结论。使用本 App 不替代专业医疗建议，在做出任何健康相关决定前请咨询医生。
-• 账户与游客模式：您无需注册账户（即以游客模式）即可使用本 App 的基础扫描与成分查询功能。创建账户后，您可以使用多成员档案管理、自定义风险列表等扩展功能。
+        h1 {
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            text-align: center;
+        }
 
-二、数据存储与隐私保护
+        .date-info {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
 
-• 纯本地存储：当前版本中，您设置的账户/密码、成分数据库、填写的皮肤健康档案、扫描记录与比对结果，均仅保存在您的设备本机。本 App 不含账号服务器与云端同步功能。
-• 零数据收集：开发者无法访问、收集、上传或与任何第三方共享您的个人健康数据及使用记录。
-• 数据删除：卸载 App、在设置中删除账户或清除应用数据，都会永久删除上述相应数据且无法恢复。如需了解详情，请查阅《Safiony 隐私政策》。
+        h2 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin: 30px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f0;
+        }
 
-三、用户生成内容（UGC）
+        h3 {
+            font-size: 16px;
+            color: #444;
+            margin: 20px 0 10px 0;
+        }
 
-您在扫描过程中手动输入、编辑的成分名称，以及添加至“关注成分”的标记信息，仅存储于您的设备本地，不会上传至任何服务器，开发者无法访问。您应对自行输入的信息负责。
+        p {
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
 
-四、数据库来源与知识产权
+        ul {
+            margin-bottom: 15px;
+            padding-left: 20px;
+        }
 
-• 数据来源：本 App 内置的成分信息、安全提示及相关风险标签，均基于公开的法规文件（如欧盟化妆品法规、中国《已使用化妆品原料目录》等）、公开文献及行业报告整理。
-• 知识产权：本 App 不主张对原始公开数据的所有权。但本 App 的软件代码、UI 设计、标签分类体系、匹配算法及数据库整理成果的知识产权归开发者所有。
-• 使用限制：未经明确书面许可，您不得利用本 App 抓取、爬虫、复制、出售或再分发本 App 内置数据库的任何内容，不得将本 App 用于任何非法用途。
+        li {
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
 
-五、免责声明与责任限制
+        strong {
+            color: #000;
+        }
 
-• 信息局限性：本 App 的数据库基于可获取的公开信息整理，但成分标注的完整性受限于产品标签的实际标示、数据库的覆盖范围及更新时效。开发者不对因数据库未收录、OCR 文字识别偏差、标签信息不完整或配方更改导致的任何后果承担责任。
-• 个体差异：成分风险与个体的实际肤质、过敏史、使用浓度及产品配方密切相关。本 App 呈现的匹配结果仅供参考，不形成购买建议。开发者不对您使用或购买特定产品后的实际效果或健康结果承担任何法律责任。
-• 识别局限：光学字符识别（OCR）技术存在不可避免的误差。对于因光线、拍摄角度、字体变形等导致的识别错误，您应在使用前自行核对原产品标签。
+        /* 分割线 */
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #ddd, transparent);
+            margin: 40px 0;
+            border: none;
+        }
 
-六、订阅与付费
+        .contact-email {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: 500;
+        }
 
-Safiony 提供部分高级功能（如多用户档案、全品类识别等），您可以通过 App Store 内购进行解锁。
+        /* 针对小屏幕的适配 */
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px 20px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
 
-• 订阅方案：
-· 月度订阅：时长 1 个月，价格以 App Store 实时展示为准。
-· 年度订阅：时长 1 年，价格以 App Store 实时展示为准。
-· 永久买断：一次性付费，非自动续订。具体价格以 App 内购买流程展示为准。
-• 自动续订机制：对于自动续订订阅，您的 Apple ID 账户将在当前订阅周期结束前 24 小时内自动扣款续订，除非您在当前周期结束前至少 24 小时关闭自动续订。
-• 管理与取消：您可以在 iOS 设备的“设置” > “Apple ID” > “订阅”中管理或取消自动续订。取消后，当前订阅周期的剩余时长仍然可用，到期后不再扣款。
-• 退款：所有退款请求需通过 Apple 的官方退款流程提交，开发者无权直接为您处理退款。
+<div class="container">
 
-七、协议更新与终止
+    <!-- 英文用户协议 -->
+    <div class="card">
+        <h1>Safiony Terms of Use</h1>
+        <div class="date-info">
+            Effective Date: December 12, 2026
+        </div>
 
-• 协议更新：本协议随 App 版本更新。当发生重大变更时，我们会在 App 内通过弹窗或更新说明的方式告知您。若您在协议更新后继续使用本 App，即视为接受修订后的条款。
-• 终止权：您有权随时在设置页中删除账户及全部本地数据，终止本协议。若您违反本协议中的使用限制条款，开发者保留通过技术手段限制或终止您使用本 App 的权利。
+        <p>Welcome to Safiony. Please read the following terms carefully before using the App. By downloading, installing, or using this App, you agree to be bound by these terms. If you do not agree with any part of these terms, please stop using the App and uninstall it.</p>
 
-八、联系我们
+        <h2>1. Description of Service and Tool Positioning</h2>
+        <ul>
+            <li><strong>Tool Functionality:</strong> Safiony is an identification and information retrieval tool for ingredient lists of personal care products. The App is designed to compare the product ingredients you scan or input with the personal skin condition profile you have filled out and the built-in public ingredient database, and to present you with matching records.</li>
+            <li><strong>Non-Medical Nature:</strong> The App only provides retrieval and presentation of public information and does not constitute medical advice, diagnosis, treatment plans, or a final conclusion regarding the safety of any product. The use of this App does not replace professional medical advice. Please consult a doctor before making any health-related decisions.</li>
+            <li><strong>Accounts and Guest Mode:</strong> You can use the basic scanning and ingredient query functions of the App without registering an account (i.e., in Guest Mode). After creating an account, you can use expanded features such as multi-member profile management and custom risk lists.</li>
+        </ul>
 
-若您对本协议有任何疑问，或在使用过程中遇到问题，可发送邮件至 13510810815@139.com 与我们联系。
+        <h2>2. Data Storage and Privacy Protection</h2>
+        <ul>
+            <li><strong>Purely Local Storage:</strong> In the current version, the account/password you set, the ingredient database, the skin health profile you fill out, scan records, and matching results are all stored solely on your local device. The App does not contain account servers or cloud synchronization features.</li>
+            <li><strong>Zero Data Collection:</strong> The developer cannot access, collect, upload, or share your personal health data and usage records with any third parties.</li>
+            <li><strong>Data Deletion:</strong> Uninstalling the App, deleting your account in the settings, or clearing app data will permanently delete the corresponding data mentioned above and cannot be recovered. For more details, please refer to the "Safiony Privacy Policy."</li>
+        </ul>
+
+        <h2>3. User-Generated Content (UGC)</h2>
+        <p>The ingredient names you manually enter or edit during the scanning process, as well as the tag information added to your "Watchlist," are stored only locally on your device, will not be uploaded to any server, and cannot be accessed by the developer. You are responsible for the information you input.</p>
+
+        <h2>4. Database Sources and Intellectual Property</h2>
+        <ul>
+            <li><strong>Data Sources:</strong> The built-in ingredient information, safety warnings, and related risk tags in the App are compiled based on public regulatory documents (such as EU Cosmetic Regulations, China's "Inventory of Existing Cosmetic Ingredients," etc.), public literature, and industry reports.</li>
+            <li><strong>Intellectual Property:</strong> The App does not claim ownership of the original public data. However, the intellectual property rights to the App's software code, UI design, tag classification system, matching algorithm, and database compilation results belong to the developer.</li>
+            <li><strong>Usage Restrictions:</strong> Without explicit written permission, you may not use the App to scrape, crawl, copy, sell, or redistribute any content of the built-in database, and you may not use the App for any illegal purposes.</li>
+        </ul>
+
+        <h2>5. Disclaimer and Limitation of Liability</h2>
+        <ul>
+            <li><strong>Information Limitations:</strong> The App's database is compiled based on available public information; however, the completeness of ingredient labeling is limited by the actual labeling on the product, the coverage of the database, and the timeliness of updates. The developer assumes no liability for any consequences arising from ingredients not being included in the database, OCR text recognition deviations, incomplete label information, or formula changes.</li>
+            <li><strong>Individual Differences:</strong> Ingredient risks are closely related to an individual's actual skin type, allergy history, usage concentration, and the product's formula. The matching results presented by the App are for reference only and do not constitute purchasing advice. The developer assumes no legal liability for the actual effects or health outcomes after you use or purchase a specific product.</li>
+            <li><strong>Recognition Limitations:</strong> Optical Character Recognition (OCR) technology is subject to inevitable errors. For recognition errors caused by lighting, camera angles, font distortion, etc., you should independently verify the original product label before use.</li>
+        </ul>
+
+        <h2>6. Subscriptions and Payments</h2>
+        <p>Safiony offers certain premium features (such as multi-user profiles, full category recognition, etc.), which you can unlock through Apple App Store In-App Purchases.</p>
+        <ul>
+            <li><strong>Subscription Plans:</strong>
+                <ul>
+                    <li>Monthly Subscription: Duration of 1 month. The price is subject to the real-time display on the App Store.</li>
+                    <li>Yearly Subscription: Duration of 1 year. The price is subject to the real-time display on the App Store.</li>
+                    <li>Lifetime Purchase: A one-time payment, not an auto-renewing subscription. The specific price is subject to the display in the in-app purchase flow.</li>
+                </ul>
+            </li>
+            <li><strong>Auto-Renewal Mechanism:</strong> For auto-renewing subscriptions, your Apple ID account will be automatically charged for renewal within 24 hours prior to the end of the current subscription period, unless auto-renewal is turned off at least 24 hours before the end of the current period.</li>
+            <li><strong>Management and Cancellation:</strong> You can manage or cancel auto-renewal in your iOS device's "Settings" > "Apple ID" > "Subscriptions". After cancellation, the remaining time in the current subscription period will still be available, and no further charges will be made upon expiration.</li>
+            <li><strong>Refunds:</strong> All refund requests must be submitted through Apple's official refund process. The developer does not have the authority to process refunds for you directly.</li>
+        </ul>
+
+        <h2>7. Agreement Updates and Termination</h2>
+        <ul>
+            <li><strong>Agreement Updates:</strong> This agreement is updated with new versions of the App. When material changes occur, we will notify you within the App via a pop-up or update notes. If you continue to use the App after the agreement is updated, it is deemed that you accept the revised terms.</li>
+            <li><strong>Right to Terminate:</strong> You have the right to delete your account and all local data in the settings page at any time to terminate this agreement. If you violate the usage restriction clauses in this agreement, the developer reserves the right to restrict or terminate your use of the App through technical means.</li>
+        </ul>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions about this agreement or encounter any problems during use, you can contact us by sending an email to <a href="mailto:13510810815@139.com" class="contact-email">13510810815@139.com</a>.</p>
+    </div>
+
+    <!-- 分割线 -->
+    <hr class="divider">
+
+    <!-- 中文用户协议 -->
+    <div class="card">
+        <h1>Safiony 用户协议</h1>
+        <div class="date-info">
+            生效日期：2026年12月12日
+        </div>
+
+        <p>欢迎使用 Safiony。请在使用本 App 前仔细阅读以下条款。您下载、安装或使用本 App，即表示您同意受本协议的约束。如果您不同意本协议的任何内容，请停止使用并卸载本 App。</p>
+
+        <h2>一、服务说明与工具定位</h2>
+        <ul>
+            <li><strong>工具属性：</strong>Safiony 是一款个人洗护产品成分表的识别与信息检索工具。本 App 旨在将您扫描或输入的产品成分，与您自行填写的个人皮肤状态档案及内置的公开成分数据库进行比对，并向您呈现匹配的记录。</li>
+            <li><strong>非医疗属性：</strong>本 App 仅提供公开信息的检索与呈现，不构成医疗建议、诊断、治疗方案或对任何产品安全性的最终结论。使用本 App 不替代专业医疗建议，在做出任何健康相关决定前请咨询医生。</li>
+            <li><strong>账户与游客模式：</strong>您无需注册账户（即以游客模式）即可使用本 App 的基础扫描与成分查询功能。创建账户后，您可以使用多成员档案管理、自定义风险列表等扩展功能。</li>
+        </ul>
+
+        <h2>二、数据存储与隐私保护</h2>
+        <ul>
+            <li><strong>纯本地存储：</strong>当前版本中，您设置的账户/密码、成分数据库、填写的皮肤健康档案、扫描记录与比对结果，均仅保存在您的设备本机。本 App 不含账号服务器与云端同步功能。</li>
+            <li><strong>零数据收集：</strong>开发者无法访问、收集、上传或与任何第三方共享您的个人健康数据及使用记录。</li>
+            <li><strong>数据删除：</strong>卸载 App、在设置中删除账户或清除应用数据，都会永久删除上述相应数据且无法恢复。如需了解详情，请查阅《Safiony 隐私政策》。</li>
+        </ul>
+
+        <h2>三、用户生成内容（UGC）</h2>
+        <p>您在扫描过程中手动输入、编辑的成分名称，以及添加至“关注成分”的标记信息，仅存储于您的设备本地，不会上传至任何服务器，开发者无法访问。您应对自行输入的信息负责。</p>
+
+        <h2>四、数据库来源与知识产权</h2>
+        <ul>
+            <li><strong>数据来源：</strong>本 App 内置的成分信息、安全提示及相关风险标签，均基于公开的法规文件（如欧盟化妆品法规、中国《已使用化妆品原料目录》等）、公开文献及行业报告整理。</li>
+            <li><strong>知识产权：</strong>本 App 不主张对原始公开数据的所有权。但本 App 的软件代码、UI 设计、标签分类体系、匹配算法及数据库整理成果的知识产权归开发者所有。</li>
+            <li><strong>使用限制：</strong>未经明确书面许可，您不得利用本 App 抓取、爬虫、复制、出售或再分发本 App 内置数据库的任何内容，不得将本 App 用于任何非法用途。</li>
+        </ul>
+
+        <h2>五、免责声明与责任限制</h2>
+        <ul>
+            <li><strong>信息局限性：</strong>本 App 的数据库基于可获取的公开信息整理，但成分标注的完整性受限于产品标签的实际标示、数据库的覆盖范围及更新时效。开发者不对因数据库未收录、OCR 文字识别偏差、标签信息不完整或配方更改导致的任何后果承担责任。</li>
+            <li><strong>个体差异：</strong>成分风险与个体的实际肤质、过敏史、使用浓度及产品配方密切相关。本 App 呈现的匹配结果仅供参考，不形成购买建议。开发者不对您使用或购买特定产品后的实际效果或健康结果承担任何法律责任。</li>
+            <li><strong>识别局限：</strong>光学字符识别（OCR）技术存在不可避免的误差。对于因光线、拍摄角度、字体变形等导致的识别错误，您应在使用前自行核对原产品标签。</li>
+        </ul>
+
+        <h2>六、订阅与付费</h2>
+        <p>Safiony 提供部分高级功能（如多用户档案、全品类识别等），您可以通过 App Store 内购进行解锁。</p>
+        <ul>
+            <li><strong>订阅方案：</strong>
+                <ul>
+                    <li>月度订阅：时长 1 个月，价格以 App Store 实时展示为准。</li>
+                    <li>年度订阅：时长 1 年，价格以 App Store 实时展示为准。</li>
+                    <li>永久买断：一次性付费，非自动续订。具体价格以 App 内购买流程展示为准。</li>
+                </ul>
+            </li>
+            <li><strong>自动续订机制：</strong>对于自动续订订阅，您的 Apple ID 账户将在当前订阅周期结束前 24 小时内自动扣款续订，除非您在当前周期结束前至少 24 小时关闭自动续订。</li>
+            <li><strong>管理与取消：</strong>您可以在 iOS 设备的“设置” > “Apple ID” > “订阅”中管理或取消自动续订。取消后，当前订阅周期的剩余时长仍然可用，到期后不再扣款。</li>
+            <li><strong>退款：</strong>所有退款请求需通过 Apple 的官方退款流程提交，开发者无权直接为您处理退款。</li>
+        </ul>
+
+        <h2>七、协议更新与终止</h2>
+        <ul>
+            <li><strong>协议更新：</strong>本协议随 App 版本更新。当发生重大变更时，我们会在 App 内通过弹窗或更新说明的方式告知您。若您在协议更新后继续使用本 App，即视为接受修订后的条款。</li>
+            <li><strong>终止权：</strong>您有权随时在设置页中删除账户及全部本地数据，终止本协议。若您违反本协议中的使用限制条款，开发者保留通过技术手段限制或终止您使用本 App 的权利。</li>
+        </ul>
+
+        <h2>八、联系我们</h2>
+        <p>若您对本协议有任何疑问，或在使用过程中遇到问题，可发送邮件至 <a href="mailto:13510810815@139.com" class="contact-email">13510810815@139.com</a> 与我们联系。</p>
+    </div>
+
+</div>
+
+</body>
+</html>
